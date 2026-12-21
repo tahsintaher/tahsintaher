@@ -9,7 +9,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 <img src="banner.jpeg" alt="Tahsin Taher banner" width="100%">
 ---
 
-## 🧰 Tools I'm working with
+## 🟢 Tools I'm working with
 
 | Area | Tools |
 |---|---|
@@ -21,7 +21,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 
 ---
 
-## 📂 Featured projects
+## 🟡 Featured projects
 
 | Project | Business question | Tools |
 |---|---|---|
@@ -33,7 +33,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 
 ---
 
-## 🏦 Banking background
+## 🟠 Banking background
 
 - **Head of Client Segments & Strategy**, Mutual Trust Bank Ltd (2021 – 2026): led businesses across Priority, Payroll, Women and Student Banking segments to grow sustainably.
 - **Head of Retail Products & Digital Banking**, Dhaka Bank Limited (2017 – 2021): product development, revenue modeling and pricing, setting up payroll banking, and portfolio optimization.
@@ -43,7 +43,7 @@ I use this experience to frame every analysis around a real decision a financial
 
 ---
 
-## 🎓 Education & certifications
+## 🔵 Education & certifications
 
 - Master of Business Analytics (FinTech), University of Auckland, 2026 – 2028
 - MBA (Finance), IBA, University of Dhaka
@@ -52,7 +52,7 @@ I use this experience to frame every analysis around a real decision a financial
 
 ---
 
-## 📫 Let's connect
+## 🟣 Let's connect
 
 - LinkedIn: [linkedin.com/in/tahsintaher](https://www.linkedin.com/in/tahsintaher)
 - Open to conversations about banking products/services, analytics, FinTech and digital transformation.
