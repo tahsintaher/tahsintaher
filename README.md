@@ -26,7 +26,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 | Project | Business question | Tools |
 |---|---|---|
 | [**bank-customer-segmentation-kmeans**](link-to-repo) | How can a retail bank segment customers by profitability to shape its offers? | R, k-means, CLV |
-| [**harbourfresh-production-optimization**](../harbourfresh-production-optimization) | Which production and packaging investment maximizes return? | Excel, Solver |
+| [**harbourfresh-production-optimization**](https://github.com/tahsintaher/harbourfresh-production-optimization) | Which production and packaging investment maximizes return? | Excel, Solver |
 | [**project-3-name**](link-to-repo) | [One-line business question] | [Tools] |
 
 *More coming as I progress through my degree.*
