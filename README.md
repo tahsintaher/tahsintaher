@@ -12,10 +12,10 @@ I'm interested in roles in financial institutions, digital financial services, F
 
 | Area | Tools |
 |---|---|
-| Languages | R, SQL, Python |
-| Data platforms | Snowflake |
+| Languages | SQL, R, Python |
+| Data platforms | Snowflake , MS ACCESS , SQL SERVER |
 | BI & visualization | Power BI, Excel (incl. Solver) |
-| Methods | Predictive modelling, customer segmentation (k-means), optimization, CLV analysis |
+| Methods | Predictive modeling, customer segmentation (k-means), optimization, CLV analysis, hypothesis testing, simulation |
 | Ways of working | Business analysis (CBAP, IIBA), Jira, Agile |
 
 ---
@@ -27,7 +27,6 @@ I'm interested in roles in financial institutions, digital financial services, F
 | [**bank-customer-segmentation-kmeans**](link-to-repo) | How can a retail bank segment customers by profitability to shape its offers? | R, k-means, CLV |
 | [**harbourfresh-production-optimisation**](link-to-repo) | Which production and packaging investment maximises return? | Excel, Solver |
 | [**project-3-name**](link-to-repo) | [One-line business question] | [Tools] |
-| [**project-4-name**](link-to-repo) | [One-line business question] | [Tools] |
 
 *More coming as I progress through my degree.*
 
