@@ -6,6 +6,7 @@ I spent 20 years in consumer banking, priority banking and digital banking, work
 
 I'm interested in roles in financial institutions, digital financial services, FinTech, and management consultancy across Oceania, Asia-Pacific, and the Gulf region.
 
+<img src="banner.jpg" alt="Tahsin Taher banner" width="100%">
 ---
 
 ## 🧰 Tools I'm working with
