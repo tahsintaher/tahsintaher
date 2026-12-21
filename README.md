@@ -1,17 +1,10 @@
-<!--
-HOW TO USE:
-1. On GitHub, create a PUBLIC repository named exactly the same as your username (e.g. tahsintaher).
-2. Tick "Add a README file", then paste this content into README.md.
-3. Replace everything in [square brackets] as you complete projects.
--->
+# Hello, I'm Tahsin Taher.
 
-# Hi, I'm Tahsin Taher 👋
+**A Veteran banker completing studies in business analytics | FinTech | University of Auckland, New Zealand**
 
-**Veteran banker turned business analytics student | FinTech | Auckland, New Zealand**
+I spent 20 years in consumer banking, priority banking and digital banking, working across products, pricing, client segments and digital transformation. I'm now completing a **Master of Business Analytics (FinTech)** at the **University of Auckland** (Sep 2026 – Jan 2028) to combine my banking domain knowledge with data analytics tools and techniques.
 
-I spent 20 years in retail, priority and digital banking, working across products, pricing, client segments and digital transformation. I'm now completing a **Master of Business Analytics (FinTech)** at the **University of Auckland** (Sep 2026 – Jan 2028) to combine deep banking domain knowledge with data science and predictive modelling.
-
-I'm interested in roles in banking analytics, digital financial services, FinTech and management consulting across Oceania, Asia-Pacific and the Gulf region.
+I'm interested in roles in financial institutions, digital financial services, FinTech, and management consultancy across Oceania, Asia-Pacific, and the Gulf region.
 
 ---
 
@@ -21,9 +14,9 @@ I'm interested in roles in banking analytics, digital financial services, FinTec
 |---|---|
 | Languages | R, SQL, Python |
 | Data platforms | Snowflake |
-| BI & visualisation | Power BI, Excel (incl. Solver) |
-| Methods | Predictive modelling, customer segmentation (k-means), optimisation, CLV analysis |
-| Ways of working | Business analysis (IIBA/ECBA prep), Jira, Agile |
+| BI & visualization | Power BI, Excel (incl. Solver) |
+| Methods | Predictive modelling, customer segmentation (k-means), optimization, CLV analysis |
+| Ways of working | Business analysis (CBAP, IIBA), Jira, Agile |
 
 ---
 
@@ -42,11 +35,11 @@ I'm interested in roles in banking analytics, digital financial services, FinTec
 
 ## 🏦 Banking background
 
-- **Head of Client Segments & Strategy**, Mutual Trust Bank Ltd (2021 – 2026): led strategy across Priority, Payroll, Women's and Student Banking segments.
-- **Head of Retail Products & Digital Banking**, Dhaka Bank Limited (2017 – 2021): product development, pricing, payroll banking and portfolio optimisation.
-- **Standard Chartered Bank** (2006 – 2017): product and portfolio management, segmentation and customer analytics, personal segment strategy.
+- **Head of Client Segments & Strategy**, Mutual Trust Bank Ltd (2021 – 2026): led businesses across Priority, Payroll, Women and Student Banking segments to grow sustainably.
+- **Head of Retail Products & Digital Banking**, Dhaka Bank Limited (2017 – 2021): product development, revenue modeling and pricing, setting up payroll banking, and portfolio optimization.
+- **Standard Chartered Bank** (2006 – 2017): business intelligence, product and portfolio management, segmentation and customer analytics, personal segment head.
 
-I use this experience to frame every analysis around a real decision a bank would need to make.
+I use this experience to frame every analysis around a real decision a financial institution would need to make.
 
 ---
 
@@ -55,15 +48,15 @@ I use this experience to frame every analysis around a real decision a bank woul
 - Master of Business Analytics (FinTech), University of Auckland, 2026 – 2028
 - MBA (Finance), IBA, University of Dhaka
 - BBA (Accounting & Finance), North South University
-- IIBA ECBA exam preparation · Introduction to Data Analytics for Business · Introduction to Jira (Atlassian)
+- IIBA CBAP exam preparation · Introduction to Data Analytics for Business · Introduction to Jira (Atlassian)
 
 ---
 
 ## 📫 Let's connect
 
 - LinkedIn: [linkedin.com/in/tahsintaher](https://www.linkedin.com/in/tahsintaher)
-- Open to conversations about analytics, FinTech and banking transformation.
+- Open to conversations about banking products/services, analytics, FinTech and digital transformation.
 
 ---
 
-> **Note:** All projects use public, synthetic or anonymised data. No confidential bank or client information is shared in these repositories.
+> **Note:** All projects use public, synthetic, or anonymized data. No confidential bank or client information is shared in these repositories.
