@@ -33,7 +33,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 
 ---
 
-## 🟠 Banking background
+## 🟠 Career background
 
 - **Head of Client Segments & Strategy**, Mutual Trust Bank Ltd (2021 – 2026): led businesses across Priority, Payroll, Women and Student Banking segments to grow sustainably.
 - **Head of Retail Products & Digital Banking**, Dhaka Bank Limited (2017 – 2021): product development, revenue modeling and pricing, setting up payroll banking, and portfolio optimization.
