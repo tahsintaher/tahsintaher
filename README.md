@@ -26,7 +26,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 
 | Project | Business question | Tools |
 |---|---|---|
-| [**harbourfresh-production-optimization**](https://github.com/tahsintaher/harbourfresh-production-optimization) | Which production and packaging investment maximizes return? | Excel, Solver |
+| [**harbourfresh-production-optimization**](https://github.com/tahsintaher/harbourfresh-production-optimization) | Which production and packaging investment maximizes return? | Excel, Solver, monte-carlo simulation |
 | [**project-3-name**](link-to-repo) | [One-line business question] | [Tools] |
 
 *More coming as I progress through my degree.*
