@@ -27,7 +27,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 | Project | Business question | Tools |
 |---|---|---|
 | [**harbourfresh-production-optimization**](https://github.com/tahsintaher/harbourfresh-production-optimization) | Which production and packaging investment maximizes return? | Excel, Solver, monte-carlo simulation |
-| [**project-3-name**](link-to-repo) | [One-line business question] | [Tools] |
+| [**XYNZ Bank: Customer Segmentation & Value Drivers**](https://github.com/tahsintaher/xynz_bank_segmentation_profitability_model) | Which customers create the most value for the bank, what drives that value, and how should the groups to be served? | Excel, R Studio, K-means, silhouette scores and regression |
 
 *More coming as I progress through my degree.*
 
