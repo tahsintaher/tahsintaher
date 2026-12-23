@@ -28,6 +28,7 @@ I'm interested in roles in financial institutions, digital financial services, F
 |---|---|---|
 | [**harbourfresh-production-optimization**](https://github.com/tahsintaher/harbourfresh-production-optimization) | Which production and packaging investment maximizes return? | Excel, Solver, monte-carlo simulation |
 | [**XYNZ Bank: Customer Segmentation & Value Drivers**](https://github.com/tahsintaher/xynz_bank_segmentation_profitability_model) | Which customers create the most value for the bank, what drives that value, and how should the groups to be served? | Excel, R Studio, K-means, silhouette scores and regression |
+| [**johnson_rowe_big_data_maturity**](https://github.com/tahsintaher/johnson_rowe_big_data_maturity) | Johnson & Rowe has invested heavily in analytics, but is it changing day-to-day decisions? Where does it stand, and what should leadership fix first? | Davenport's DELTA Plus model, evidence mapping, maturity scoring, critical evaluation of AI output, executive communication |
 
 *More coming as I progress through my degree.*
 
